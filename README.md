@@ -26,8 +26,9 @@ I'm passionate about learning, building practical projects, and strengthening my
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript">
   <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" height="45" alt="Figma">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/openai.svg" width="45" height="45" alt="ChatGPT">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap">
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="45" height="45" alt="Canva">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/canva.svg" width="45" height="45" alt="Canva">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub">
 </p>
